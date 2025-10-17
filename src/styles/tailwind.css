@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply font-sans text-zinc-900;
+  }
+}
+
+@layer components {
+  .sheet {
+    width: 794px;
+    min-height: 1123px;
+    @apply bg-paper rounded-[28px] shadow-card overflow-hidden;
+  }
+  .rail-badge {
+    @apply bg-brand-700 text-white text-xs font-semibold px-3 py-2 rounded-full;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+  .section-card {
+    @apply bg-lavender rounded-xl p-4;
+  }
+  .table-heading {
+    @apply bg-brand-700 text-white rounded-t-xl px-4 py-2 text-sm font-semibold;
+  }
+  .grid-table {
+    @apply bg-lavender rounded-b-xl p-0 overflow-hidden;
+  }
+  .h-divider {
+    @apply h-px bg-zinc-200 my-4;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-brand-700 hover:bg-brand-600 text-white px-5 py-2.5 font-semibold transition;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border border-brand-700 text-brand-700 px-4 py-2 font-medium hover:bg-brand-700 hover:text-white transition;
+  }
+}
